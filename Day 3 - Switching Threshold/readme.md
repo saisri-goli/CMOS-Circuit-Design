@@ -218,11 +218,9 @@ $
 
 Or,
 
-$
 \[
 I_{DSP}+I_{DSN}=0
 \]
-$
 
 During the transition region, both transistors conduct simultaneously, resulting in short-circuit current from VDD to ground.
 

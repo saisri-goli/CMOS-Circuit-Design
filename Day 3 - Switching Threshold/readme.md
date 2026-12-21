@@ -200,21 +200,17 @@ The switching threshold (VM) is defined as the input voltage at which the input 
 
 Therefore:
 
-$
 \[
 V_{IN}=V_{OUT}=V_M
 \]
-$
 
 At this operating point, both NMOS and PMOS transistors are ON and conduct current.
 
 The current flowing through the PMOS is equal in magnitude and opposite in reference direction to the NMOS current.
 
-$
-[
+\[
 I_{DSP}=-I_{DSN}
-]
-$
+\]
 
 Or,
 

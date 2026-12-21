@@ -211,9 +211,9 @@ At this operating point, both NMOS and PMOS transistors are ON and conduct curre
 The current flowing through the PMOS is equal in magnitude and opposite in reference direction to the NMOS current.
 
 $
-\[
+[
 I_{DSP}=-I_{DSN}
-\]
+]
 $
 
 Or,

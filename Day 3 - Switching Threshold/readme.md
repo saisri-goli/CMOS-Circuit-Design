@@ -232,11 +232,11 @@ To calculate the switching threshold, we apply the current-balance condition at 
 
 At VM:
 
-$
+$$
 \[
 V_{IN}=V_{OUT}=V_M
 \]
-$
+$$
 
 Both NMOS and PMOS are considered to be operating in saturation for the derivation shown.
 
@@ -244,7 +244,7 @@ Using the drain current equations:
 
 **NMOS current:**
 
-$
+$$
 \[
 I_{DSN}=K_n
 \left[
@@ -252,11 +252,11 @@ I_{DSN}=K_n
 -\frac{V_{DSATN}^{2}}{2}
 \right]
 \]
-$
+$$
 
 **PMOS current magnitude:**
 
-$
+$$
 \[
 |I_{DSP}|=K_p
 \left[
@@ -264,50 +264,50 @@ $
 -\frac{V_{DSATP}^{2}}{2}
 \right]
 \]
-$
+$$
 
 Since the current magnitudes are equal:
 
-$
+$$
 \[
 |I_{DSP}|=I_{DSN}
 \]
-$
+$$
 
 Equating the two expressions and rearranging gives:
 
-$
+$$
 \[
 V_M=\frac{R\cdot V_{DD}}{1+R}
 \]
-$
+$$
 
 Where:
 
-$
+$$
 \[
 R=\frac{K_p\cdot V_{DSATP}}
 {K_n\cdot V_{DSATN}}
 \]
-$
+$$
 
 Considering the transistor dimensions:
 
-$
+$$
 \[
 K_n=K_n'\left(\frac{W_n}{L_n}\right)
 \]
-$
+$$
 
-$
+$$
 \[
 K_p=K_p'\left(\frac{W_p}{L_p}\right)
 \]
-$
+$$
 
 Therefore:
 
-$
+$$
 \[
 R=
 \frac{
@@ -316,7 +316,7 @@ R=
 \left(\frac{W_n}{L_n}\right)K_n'V_{DSATN}
 }
 \]
-$
+$$
 
 This shows that the switching threshold depends on the relative strengths of the PMOS and NMOS transistors.
 
@@ -334,23 +334,23 @@ This shows that the switching threshold depends on the relative strengths of the
 
 From the switching threshold equation:
 
-$
+$$
 \[
 V_M=\frac{R\cdot V_{DD}}{1+R}
 \]
-$
+$$
 
 We rearrange:
 
-$
+$$
 \[
 R=\frac{V_M}{V_{DD}-V_M}
 \]
-$
+$$
 
 Substituting the expression for R:
 
-$
+$$
 \[
 \frac{V_M}{V_{DD}-V_M}
 =
@@ -360,11 +360,11 @@ $
 \left(\frac{W_n}{L_n}\right)K_n'V_{DSATN}
 }
 \]
-$
+$$
 
 Rearranging to calculate the required W/L ratio:
 
-$
+$$
 \[
 \boxed{
 \frac{(W_p/L_p)}{(W_n/L_n)}
@@ -376,7 +376,7 @@ K_p'V_{DSATP}(V_{DD}-V_M)
 }
 }
 \]
-$
+$$
 
 This equation helps us determine the required PMOS-to-NMOS sizing ratio for a desired switching threshold.
 
@@ -461,25 +461,25 @@ The following table summarizes the results obtained by changing the PMOS-to-NMOS
 
 When:
 
-$
+$$
 \[
 \frac{W_p}{L_p}=2\left(\frac{W_n}{L_n}\right)
 \]
-$
+$$
 
 The rise delay and fall delay are approximately equal.
 
-$
+$$
 \[
 T_{rise}=80ps
 \]
-$
+$$
 
-$
+$$
 \[
 T_{fall}=76ps
 \]
-$
+$$
 
 This configuration provides a more balanced rise and fall response.
 

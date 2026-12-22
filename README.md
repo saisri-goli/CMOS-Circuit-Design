@@ -43,7 +43,7 @@ The first day focused on understanding the fundamental operating principles of M
 
 Explored MOSFET characteristics using SPICE netlists and studied how different transistor parameters influence drain current and device behaviour.
 
-[Go to Day 1 README →](Day-1/README.md)
+[Go to Day 1 README →](Day%201%20-%20NMOS/Readme.md)
 
 ---
 
@@ -67,7 +67,7 @@ The second day focused on understanding velocity saturation and the electrical c
 
 Studied CMOS inverter characteristics and explored how transistor sizing and device behaviour affect the inverter's output response.
 
-[Go to Day 2 README →](Day-2/README.md)
+[Go to Day 2 README →](Day%202%20-%20VTC/Readme.md)
 
 ---
 
@@ -94,7 +94,7 @@ Performed simulations with different PMOS-to-NMOS sizing ratios and compared swi
 
 Observed that appropriate transistor sizing can balance rise and fall delays, which is important for practical CMOS circuit design.
 
-[Go to Day 3 README →](Day-3/README.md)
+[Go to Day 3 README →](Day%203%20-%20Switching%20Threshold/readme.md)
 
 ---
 
@@ -121,7 +121,7 @@ Studied different transistor sizing combinations and compared their NMH, NML, an
 
 Also explored how noise-induced voltage variations can affect the interpretation of logic 0 and logic 1.
 
-[Go to Day 4 README →](Day-4/README.md)
+[Go to Day 4 README →](Day%204%20-%20Noise%20Margin/Readme.md)
 
 ---
 
@@ -157,7 +157,7 @@ Performed SPICE simulations using different supply voltages and transistor sizin
 
 Compared inverter gain, switching threshold, and output characteristics to understand the impact of power supply and process variations.
 
-[Go to Day 5 README →](Day-5/README.md)
+[Go to Day 5 README →](Day%205%20-%20Power%20Supply%20and%20Device%20Variations/readme.md)
 
 ---
 

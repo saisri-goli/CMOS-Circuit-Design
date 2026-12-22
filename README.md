@@ -12,11 +12,11 @@ The main objective of this learning journey was to understand how CMOS circuits 
 
 ## Index
 
-1. [Day 1 – NMOS](Day-1/Readme.md)
-2. [Day 2 – Voltage Transfer Characteristics](Day-2/Readme.md)
-3. [Day 3 – Switching Threshold](Day-3/readme.md)
-4. [Day 4 – Noise Margin Analysis](Day-4/Readme.md)
-5. [Day 5 – Power Supply and Process Variations](Day-5/readme.md)
+1. [Day 1 – NMOS](Day%201%20-%20NMOS/Readme.md)
+2. [Day 2 – Voltage Transfer Characteristics](Day%202%20-%20VTC/Readme.md)
+3. [Day 3 – Switching Threshold](Day%203%20-%20Switching%20Threshold/readme.md)
+4. [Day 4 – Noise Margin Analysis](Day%204%20-%20Noise%20Margin/Readme.md)
+5. [Day 5 – Power Supply and Process Variations](Day%205%20-%20Power%20Supply%20and%20Device%20Variations/readme.md)
 
 ---
 
